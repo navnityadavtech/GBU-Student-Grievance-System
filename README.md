@@ -1,5 +1,4 @@
 # GBU-Student-Grievance-System
-# GBU Student Grievance System
 
 A web-based **Student Grievance Management System** designed to help students register, track, and manage their complaints efficiently.
 
